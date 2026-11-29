@@ -1,0 +1,12 @@
+{
+  "name": "windtrace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "inspect:store": "node scripts/store-tool.mjs inspect data/opfs-v1-release"
+  }
+}

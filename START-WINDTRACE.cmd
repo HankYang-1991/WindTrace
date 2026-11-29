@@ -1,0 +1,13 @@
+@echo off
+cd /d "%~dp0"
+where node >nul 2>nul
+if errorlevel 1 (
+  echo Node.js 22 or newer is required. Install from https://nodejs.org
+  pause
+  exit /b 1
+)
+node scripts/build.mjs
+if errorlevel 1 exit /b 1
+echo Open http://127.0.0.1:4173 in Chrome or Edge.
+echo Keep this window open while using WindTrace. Press Ctrl+C to stop.
+node scripts/serve.mjs

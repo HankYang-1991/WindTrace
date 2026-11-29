@@ -1,0 +1,841 @@
+[
+  {
+    "kind": "mtr",
+    "value": 300,
+    "reason": "Synthetic v1 demonstration: mtr",
+    "values": {
+      "wtg": 15,
+      "length": 50,
+      "mtr": 300,
+      "excVoltage": 220,
+      "excAmpacity": 800
+    },
+    "before": {
+      "capacity": 560,
+      "delta": 0,
+      "percent": 0,
+      "mtrLoading": 84.21052631578948,
+      "n1": 168.42105263157896,
+      "iacCurrent": 644.5696785211134,
+      "iacAmpacity": 700,
+      "iacUtilisation": 92.08138264587333,
+      "iacMargin": 55.43032147888664,
+      "iacStringCapacity": 70,
+      "iacPowerLimit": 76.01970994419801,
+      "iacTurbineLimit": 15.203941988839603,
+      "connectedMW": 280,
+      "requiredMVA": 294.7368421052632,
+      "mtrMargin": 55.26315789473682,
+      "excVoltage": 220,
+      "excAmpacity": 800,
+      "chargingCurrent": 430.95872894205013,
+      "chargingPerCircuit": 164.21733118844566,
+      "excSendingQ": 92.0315494500817,
+      "excReceivingQ": 256.24888063852734,
+      "excSendingCurrent": 773.4836142253359,
+      "excReceivingCurrent": 996.0787057632829,
+      "exportCurrent": 996.0787057632829,
+      "excRmsAlongCable": 874.225718621826,
+      "lossPerCircuit": 3.439217731949316,
+      "excUtilisation": 124.50983822041036,
+      "excMargin": -196.07870576328287,
+      "loss": 6.878435463898632,
+      "charging": 328.4346623768913,
+      "headroom": 20
+    },
+    "after": {
+      "capacity": 600,
+      "delta": 40,
+      "percent": 7.14285714285714,
+      "mtrLoading": 105.26315789473684,
+      "n1": 210.52631578947367,
+      "iacCurrent": 690.6103698440501,
+      "iacAmpacity": 700,
+      "iacUtilisation": 98.65862426343573,
+      "iacMargin": 9.38963015594993,
+      "iacStringCapacity": 75,
+      "iacPowerLimit": 76.01970994419801,
+      "iacTurbineLimit": 15.203941988839603,
+      "connectedMW": 300,
+      "requiredMVA": 315.7894736842105,
+      "mtrMargin": -15.78947368421052,
+      "excVoltage": 220,
+      "excAmpacity": 800,
+      "chargingCurrent": 430.95872894205013,
+      "chargingPerCircuit": 164.21733118844566,
+      "excSendingQ": 98.60523155365897,
+      "excReceivingQ": 262.8225627421046,
+      "excSendingCurrent": 828.73244381286,
+      "excReceivingCurrent": 1046.691295769015,
+      "exportCurrent": 1046.691295769015,
+      "excRmsAlongCable": 927.4836000480561,
+      "lossPerCircuit": 3.8710162276114617,
+      "excUtilisation": 130.83641197112686,
+      "excMargin": -246.6912957690149,
+      "loss": 7.742032455222923,
+      "charging": 328.4346623768913,
+      "headroom": -20
+    },
+    "assets": [
+      "MTR-A",
+      "EXC-A",
+      "ONS",
+      "GCP",
+      "MTR-B",
+      "EXC-B"
+    ],
+    "reviews": [
+      {
+        "id": "R-MTR",
+        "title": "主變負載與備援工況",
+        "body": "兩台主變平均分攤風場有功；功率因數 0.95。單台停運指標只供篩查，不代表本專案要求全功率 N−1。",
+        "missing": "冷卻模式、允許過載曲線、無功分配與備援準則",
+        "doc": "DOC-MTR",
+        "excerpt": "兩台主變平均分攤風場有功；功率因數 0.95。單台停運指標只供篩查，不代表本專案要求全功率 N−1。",
+        "revision": "DEMO-R0",
+        "asset": "MTR-A",
+        "path": [
+          "MTR-A",
+          "R-MTR",
+          "DOC-MTR"
+        ]
+      },
+      {
+        "id": "R-EXC",
+        "title": "輸出海纜損失與無功",
+        "body": "兩回 EXC 均分有功。C = 0.18 μF/km/相、R = 0.03 Ω/km/相、60 Hz 為示範值。充電電流 Ic = ωCLVLL/√3，每回三相充電無功 Qc = ωCLVLL²。固定 OSS 端 pf = 0.95、正無功輸出至 ONS；以等電壓分佈電容模型估算兩端電流與沿線損失，取較大端電流比較裝置載流量。未含補償、串聯電抗及電壓分佈，需完整潮流與熱模型驗證。",
+        "missing": "製造商 AC 電阻、海纜熱模型、完整 π 型潮流",
+        "doc": "DOC-EXC",
+        "excerpt": "兩回 EXC 均分有功。C = 0.18 μF/km/相、R = 0.03 Ω/km/相、60 Hz 為示範值。充電電流 Ic = ωCLVLL/√3，每回三相充電無功 Qc = ωCLVLL²。固定 OSS 端 pf = 0.95、正無功輸出至 ONS；以等電壓分佈電容模型估算兩端電流與沿線損失，取較大端電流比較裝置載流量。未含補償、串聯電抗及電壓分佈，需完整潮流與熱模型驗證。",
+        "revision": "DEMO-R2",
+        "asset": "EXC-A",
+        "path": [
+          "MTR-A",
+          "EXC-A",
+          "R-EXC",
+          "DOC-EXC"
+        ]
+      },
+      {
+        "id": "R-LF",
+        "title": "潮流與無功補償研究",
+        "body": "設計變更觸發潮流及補償研究重審；關係追蹤不取代電力系統模擬。",
+        "missing": "網路阻抗、變壓器阻抗、電壓控制及補償設定",
+        "doc": "DOC-LF",
+        "excerpt": "設計變更觸發潮流及補償研究重審；關係追蹤不取代電力系統模擬。",
+        "revision": "DEMO-R0",
+        "asset": "ONS",
+        "path": [
+          "MTR-A",
+          "EXC-A",
+          "ONS",
+          "R-LF",
+          "DOC-LF"
+        ]
+      },
+      {
+        "id": "R-GCP",
+        "title": "併網容量與輸出限制",
+        "body": "580 MW 為示範併網有功上限。裝置容量超過上限不等於實際違規；需驗證限發控制、損失及併網點實際輸出。",
+        "missing": "併網協議、限發邏輯、併網點潮流",
+        "doc": "DOC-GCP",
+        "excerpt": "580 MW 為示範併網有功上限。裝置容量超過上限不等於實際違規；需驗證限發控制、損失及併網點實際輸出。",
+        "revision": "DEMO-R0",
+        "asset": "GCP",
+        "path": [
+          "MTR-A",
+          "EXC-A",
+          "ONS",
+          "GCP",
+          "R-GCP",
+          "DOC-GCP"
+        ]
+      },
+      {
+        "id": "R-PROT",
+        "title": "保護協調與設備規格",
+        "body": "容量或 EXC 電壓變更需確認主變高壓側、開關設備、終端、絕緣、ONS 介面及保護整定；本原型不自動更換設備或推算缺少資料的短路結果。",
+        "missing": "新主變阻抗、CT 資料、短路計算及保護整定",
+        "doc": "DOC-PROT",
+        "excerpt": "容量或 EXC 電壓變更需確認主變高壓側、開關設備、終端、絕緣、ONS 介面及保護整定；本原型不自動更換設備或推算缺少資料的短路結果。",
+        "revision": "DEMO-R1",
+        "asset": "MTR-B",
+        "path": [
+          "MTR-B",
+          "R-PROT",
+          "DOC-PROT"
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "MTR-A"
+        },
+        "rows": 4,
+        "elapsed_ms": 0.3611
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "MTR-B"
+        },
+        "rows": 4,
+        "elapsed_ms": 0.2179
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "MTR-A",
+          "review": "R-MTR"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "EXC-A",
+          "review": "R-EXC"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "ONS",
+          "review": "R-LF"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "GCP",
+          "review": "R-GCP"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "MTR-B",
+          "review": "R-PROT"
+        },
+        "rows": 1
+      }
+    ],
+    "voltageChanged": false,
+    "baseline": "BASE-R0",
+    "engine": "Relate 1.4.0",
+    "summaryMode": "Deterministic rules; no LLM",
+    "calculationVersion": "EXC-CHARGING-1",
+    "assumptions": [
+      "40 turbines; 20 turbines connected to each transformer",
+      "2 equal export circuits",
+      "pf = 0.95",
+      "60 Hz",
+      "No losses deducted at GCP",
+      "Independent proposal against BASE-R0",
+      "EXC baseline: 220 kV, 800 A fictional installed ampacity",
+      "EXC includes distributed charging at uniform voltage: Q(x)=Qoss+x*Qc; OSS terminal PF=0.95 with positive reactive export toward ONS; no shunt compensation. Compare maximum terminal current and integrate I(x)^2 for conductor losses. Series reactance, voltage variation and loss feedback excluded; full load flow and thermal verification required",
+      "R = 0.03 ohm/km/phase and C = 0.18 microfarad/km/phase are fixed demo assumptions; verify for the selected cable voltage",
+      "Changing EXC voltage requires transformer, switchgear, termination, insulation and ONS interface review; equipment is not automatically upgraded"
+    ],
+    "id": "4459eabf-92aa-44e4-8494-391256e9b171",
+    "time": "2026-11-29T08:57:53.699Z"
+  },
+  {
+    "kind": "length",
+    "value": 65,
+    "reason": "Synthetic v1 demonstration: length",
+    "values": {
+      "wtg": 14,
+      "length": 65,
+      "mtr": 350,
+      "excVoltage": 275,
+      "excAmpacity": 800
+    },
+    "before": {
+      "capacity": 560,
+      "delta": 0,
+      "percent": 0,
+      "mtrLoading": 84.21052631578948,
+      "n1": 168.42105263157896,
+      "iacCurrent": 644.5696785211134,
+      "iacAmpacity": 700,
+      "iacUtilisation": 92.08138264587333,
+      "iacMargin": 55.43032147888664,
+      "iacStringCapacity": 70,
+      "iacPowerLimit": 76.01970994419801,
+      "iacTurbineLimit": 15.203941988839603,
+      "connectedMW": 280,
+      "requiredMVA": 294.7368421052632,
+      "mtrMargin": 55.26315789473682,
+      "excVoltage": 220,
+      "excAmpacity": 800,
+      "chargingCurrent": 430.95872894205013,
+      "chargingPerCircuit": 164.21733118844566,
+      "excSendingQ": 92.0315494500817,
+      "excReceivingQ": 256.24888063852734,
+      "excSendingCurrent": 773.4836142253359,
+      "excReceivingCurrent": 996.0787057632829,
+      "exportCurrent": 996.0787057632829,
+      "excRmsAlongCable": 874.225718621826,
+      "lossPerCircuit": 3.439217731949316,
+      "excUtilisation": 124.50983822041036,
+      "excMargin": -196.07870576328287,
+      "loss": 6.878435463898632,
+      "charging": 328.4346623768913,
+      "headroom": 20
+    },
+    "after": {
+      "capacity": 560,
+      "delta": 0,
+      "percent": 0,
+      "mtrLoading": 84.21052631578948,
+      "n1": 168.42105263157896,
+      "iacCurrent": 644.5696785211134,
+      "iacAmpacity": 700,
+      "iacUtilisation": 92.08138264587333,
+      "iacMargin": 55.43032147888664,
+      "iacStringCapacity": 70,
+      "iacPowerLimit": 76.01970994419801,
+      "iacTurbineLimit": 15.203941988839603,
+      "connectedMW": 280,
+      "requiredMVA": 294.7368421052632,
+      "mtrMargin": 55.26315789473682,
+      "excVoltage": 275,
+      "excAmpacity": 800,
+      "chargingCurrent": 700.3079345308314,
+      "chargingPerCircuit": 333.56645397653017,
+      "excSendingQ": 92.0315494500817,
+      "excReceivingQ": 425.5980034266119,
+      "excSendingCurrent": 618.7868913802688,
+      "excReceivingCurrent": 1069.5559914394867,
+      "exportCurrent": 1069.5559914394867,
+      "excRmsAlongCable": 825.642225193782,
+      "lossPerCircuit": 3.987857741534198,
+      "excUtilisation": 133.69449892993583,
+      "excMargin": -269.55599143948666,
+      "loss": 7.975715483068396,
+      "charging": 667.1329079530603,
+      "headroom": 20
+    },
+    "assets": [
+      "EXC-A",
+      "ONS",
+      "GCP",
+      "EXC-B",
+      "MTR-A",
+      "MTR-B"
+    ],
+    "reviews": [
+      {
+        "id": "R-EXC",
+        "title": "輸出海纜損失與無功",
+        "body": "兩回 EXC 均分有功。C = 0.18 μF/km/相、R = 0.03 Ω/km/相、60 Hz 為示範值。充電電流 Ic = ωCLVLL/√3，每回三相充電無功 Qc = ωCLVLL²。固定 OSS 端 pf = 0.95、正無功輸出至 ONS；以等電壓分佈電容模型估算兩端電流與沿線損失，取較大端電流比較裝置載流量。未含補償、串聯電抗及電壓分佈，需完整潮流與熱模型驗證。",
+        "missing": "製造商 AC 電阻、海纜熱模型、完整 π 型潮流",
+        "doc": "DOC-EXC",
+        "excerpt": "兩回 EXC 均分有功。C = 0.18 μF/km/相、R = 0.03 Ω/km/相、60 Hz 為示範值。充電電流 Ic = ωCLVLL/√3，每回三相充電無功 Qc = ωCLVLL²。固定 OSS 端 pf = 0.95、正無功輸出至 ONS；以等電壓分佈電容模型估算兩端電流與沿線損失，取較大端電流比較裝置載流量。未含補償、串聯電抗及電壓分佈，需完整潮流與熱模型驗證。",
+        "revision": "DEMO-R2",
+        "asset": "EXC-A",
+        "path": [
+          "EXC-A",
+          "R-EXC",
+          "DOC-EXC"
+        ]
+      },
+      {
+        "id": "R-LF",
+        "title": "潮流與無功補償研究",
+        "body": "設計變更觸發潮流及補償研究重審；關係追蹤不取代電力系統模擬。",
+        "missing": "網路阻抗、變壓器阻抗、電壓控制及補償設定",
+        "doc": "DOC-LF",
+        "excerpt": "設計變更觸發潮流及補償研究重審；關係追蹤不取代電力系統模擬。",
+        "revision": "DEMO-R0",
+        "asset": "ONS",
+        "path": [
+          "EXC-A",
+          "ONS",
+          "R-LF",
+          "DOC-LF"
+        ]
+      },
+      {
+        "id": "R-PROT",
+        "title": "保護協調與設備規格",
+        "body": "容量或 EXC 電壓變更需確認主變高壓側、開關設備、終端、絕緣、ONS 介面及保護整定；本原型不自動更換設備或推算缺少資料的短路結果。",
+        "missing": "新主變阻抗、CT 資料、短路計算及保護整定",
+        "doc": "DOC-PROT",
+        "excerpt": "容量或 EXC 電壓變更需確認主變高壓側、開關設備、終端、絕緣、ONS 介面及保護整定；本原型不自動更換設備或推算缺少資料的短路結果。",
+        "revision": "DEMO-R1",
+        "asset": "MTR-B",
+        "path": [
+          "EXC-B",
+          "MTR-B",
+          "R-PROT",
+          "DOC-PROT"
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "EXC-A"
+        },
+        "rows": 3,
+        "elapsed_ms": 0.28709999999999997
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "EXC-B"
+        },
+        "rows": 3,
+        "elapsed_ms": 0.23299999999999998
+      },
+      {
+        "statement": "MATCH p = (e:Asset {id:$source})-[:VOLTAGE_INTERFACE]->(m:Asset)-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "EXC-A"
+        },
+        "rows": 4,
+        "elapsed_ms": 0.5115000000000001
+      },
+      {
+        "statement": "MATCH p = (e:Asset {id:$source})-[:VOLTAGE_INTERFACE]->(m:Asset)-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "EXC-B"
+        },
+        "rows": 4,
+        "elapsed_ms": 0.2837
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "EXC-A",
+          "review": "R-EXC"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "ONS",
+          "review": "R-LF"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "MTR-B",
+          "review": "R-PROT"
+        },
+        "rows": 1
+      }
+    ],
+    "voltageChanged": true,
+    "baseline": "BASE-R0",
+    "engine": "Relate 1.4.0",
+    "summaryMode": "Deterministic rules; no LLM",
+    "calculationVersion": "EXC-CHARGING-1",
+    "assumptions": [
+      "40 turbines; 20 turbines connected to each transformer",
+      "2 equal export circuits",
+      "pf = 0.95",
+      "60 Hz",
+      "No losses deducted at GCP",
+      "Independent proposal against BASE-R0",
+      "EXC baseline: 220 kV, 800 A fictional installed ampacity",
+      "EXC includes distributed charging at uniform voltage: Q(x)=Qoss+x*Qc; OSS terminal PF=0.95 with positive reactive export toward ONS; no shunt compensation. Compare maximum terminal current and integrate I(x)^2 for conductor losses. Series reactance, voltage variation and loss feedback excluded; full load flow and thermal verification required",
+      "R = 0.03 ohm/km/phase and C = 0.18 microfarad/km/phase are fixed demo assumptions; verify for the selected cable voltage",
+      "Changing EXC voltage requires transformer, switchgear, termination, insulation and ONS interface review; equipment is not automatically upgraded"
+    ],
+    "id": "5ef130ed-918e-4795-a486-b97b404805ff",
+    "time": "2026-11-29T08:57:53.691Z"
+  },
+  {
+    "kind": "wtg",
+    "value": 15,
+    "iacAmpacity": 700,
+    "reason": "Synthetic v1 demonstration: wtg",
+    "values": {
+      "wtg": 15,
+      "length": 50,
+      "mtr": 350,
+      "excVoltage": 220,
+      "excAmpacity": 800,
+      "iacAmpacity": 700
+    },
+    "before": {
+      "capacity": 560,
+      "delta": 0,
+      "percent": 0,
+      "mtrLoading": 84.21052631578948,
+      "n1": 168.42105263157896,
+      "iacCurrent": 644.5696785211134,
+      "iacAmpacity": 700,
+      "iacUtilisation": 92.08138264587333,
+      "iacMargin": 55.43032147888664,
+      "iacStringCapacity": 70,
+      "iacPowerLimit": 76.01970994419801,
+      "iacTurbineLimit": 15.203941988839603,
+      "connectedMW": 280,
+      "requiredMVA": 294.7368421052632,
+      "mtrMargin": 55.26315789473682,
+      "excVoltage": 220,
+      "excAmpacity": 800,
+      "chargingCurrent": 430.95872894205013,
+      "chargingPerCircuit": 164.21733118844566,
+      "excSendingQ": 92.0315494500817,
+      "excReceivingQ": 256.24888063852734,
+      "excSendingCurrent": 773.4836142253359,
+      "excReceivingCurrent": 996.0787057632829,
+      "exportCurrent": 996.0787057632829,
+      "excRmsAlongCable": 874.225718621826,
+      "lossPerCircuit": 3.439217731949316,
+      "excUtilisation": 124.50983822041036,
+      "excMargin": -196.07870576328287,
+      "loss": 6.878435463898632,
+      "charging": 328.4346623768913,
+      "headroom": 20
+    },
+    "after": {
+      "capacity": 600,
+      "delta": 40,
+      "percent": 7.14285714285714,
+      "mtrLoading": 90.22556390977444,
+      "n1": 180.45112781954887,
+      "iacCurrent": 690.6103698440501,
+      "iacAmpacity": 700,
+      "iacUtilisation": 98.65862426343573,
+      "iacMargin": 9.38963015594993,
+      "iacStringCapacity": 75,
+      "iacPowerLimit": 76.01970994419801,
+      "iacTurbineLimit": 15.203941988839603,
+      "connectedMW": 300,
+      "requiredMVA": 315.7894736842105,
+      "mtrMargin": 34.21052631578948,
+      "excVoltage": 220,
+      "excAmpacity": 800,
+      "chargingCurrent": 430.95872894205013,
+      "chargingPerCircuit": 164.21733118844566,
+      "excSendingQ": 98.60523155365897,
+      "excReceivingQ": 262.8225627421046,
+      "excSendingCurrent": 828.73244381286,
+      "excReceivingCurrent": 1046.691295769015,
+      "exportCurrent": 1046.691295769015,
+      "excRmsAlongCable": 927.4836000480561,
+      "lossPerCircuit": 3.8710162276114617,
+      "excUtilisation": 130.83641197112686,
+      "excMargin": -246.6912957690149,
+      "loss": 7.742032455222923,
+      "charging": 328.4346623768913,
+      "headroom": -20
+    },
+    "assets": [
+      "WTG-A1-1",
+      "WTG-A1-2",
+      "WTG-A1-3",
+      "WTG-A1-4",
+      "WTG-A1-5",
+      "IAC-A1",
+      "OSS-A",
+      "MTR-A",
+      "EXC-A",
+      "ONS",
+      "GCP",
+      "WTG-A2-1",
+      "WTG-A2-2",
+      "WTG-A2-3",
+      "WTG-A2-4",
+      "WTG-A2-5",
+      "IAC-A2",
+      "WTG-A3-1",
+      "WTG-A3-2",
+      "WTG-A3-3",
+      "WTG-A3-4",
+      "WTG-A3-5",
+      "IAC-A3",
+      "WTG-A4-1",
+      "WTG-A4-2",
+      "WTG-A4-3",
+      "WTG-A4-4",
+      "WTG-A4-5",
+      "IAC-A4",
+      "WTG-B1-1",
+      "WTG-B1-2",
+      "WTG-B1-3",
+      "WTG-B1-4",
+      "WTG-B1-5",
+      "IAC-B1",
+      "OSS-B",
+      "MTR-B",
+      "EXC-B",
+      "WTG-B2-1",
+      "WTG-B2-2",
+      "WTG-B2-3",
+      "WTG-B2-4",
+      "WTG-B2-5",
+      "IAC-B2",
+      "WTG-B3-1",
+      "WTG-B3-2",
+      "WTG-B3-3",
+      "WTG-B3-4",
+      "WTG-B3-5",
+      "IAC-B3",
+      "WTG-B4-1",
+      "WTG-B4-2",
+      "WTG-B4-3",
+      "WTG-B4-4",
+      "WTG-B4-5",
+      "IAC-B4"
+    ],
+    "reviews": [
+      {
+        "id": "R-IAC",
+        "title": "集電海纜載流量",
+        "body": "末端匯流段按每串 5 部風機、66 kV、功率因數 0.95 初估。700 A 為虛構連續載流量；實際埋深、熱阻與分段電流未驗證。",
+        "missing": "敷設熱條件、分段阻抗、潮流結果",
+        "doc": "DOC-IAC",
+        "excerpt": "末端匯流段按每串 5 部風機、66 kV、功率因數 0.95 初估。700 A 為虛構連續載流量；實際埋深、熱阻與分段電流未驗證。",
+        "revision": "DEMO-R0",
+        "asset": "IAC-A1",
+        "path": [
+          "WTG-A1-1",
+          "WTG-A1-2",
+          "WTG-A1-3",
+          "WTG-A1-4",
+          "WTG-A1-5",
+          "IAC-A1",
+          "R-IAC",
+          "DOC-IAC"
+        ]
+      },
+      {
+        "id": "R-MTR",
+        "title": "主變負載與備援工況",
+        "body": "兩台主變平均分攤風場有功；功率因數 0.95。單台停運指標只供篩查，不代表本專案要求全功率 N−1。",
+        "missing": "冷卻模式、允許過載曲線、無功分配與備援準則",
+        "doc": "DOC-MTR",
+        "excerpt": "兩台主變平均分攤風場有功；功率因數 0.95。單台停運指標只供篩查，不代表本專案要求全功率 N−1。",
+        "revision": "DEMO-R0",
+        "asset": "MTR-A",
+        "path": [
+          "WTG-A1-1",
+          "WTG-A1-2",
+          "WTG-A1-3",
+          "WTG-A1-4",
+          "WTG-A1-5",
+          "IAC-A1",
+          "OSS-A",
+          "MTR-A",
+          "R-MTR",
+          "DOC-MTR"
+        ]
+      },
+      {
+        "id": "R-EXC",
+        "title": "輸出海纜損失與無功",
+        "body": "兩回 EXC 均分有功。C = 0.18 μF/km/相、R = 0.03 Ω/km/相、60 Hz 為示範值。充電電流 Ic = ωCLVLL/√3，每回三相充電無功 Qc = ωCLVLL²。固定 OSS 端 pf = 0.95、正無功輸出至 ONS；以等電壓分佈電容模型估算兩端電流與沿線損失，取較大端電流比較裝置載流量。未含補償、串聯電抗及電壓分佈，需完整潮流與熱模型驗證。",
+        "missing": "製造商 AC 電阻、海纜熱模型、完整 π 型潮流",
+        "doc": "DOC-EXC",
+        "excerpt": "兩回 EXC 均分有功。C = 0.18 μF/km/相、R = 0.03 Ω/km/相、60 Hz 為示範值。充電電流 Ic = ωCLVLL/√3，每回三相充電無功 Qc = ωCLVLL²。固定 OSS 端 pf = 0.95、正無功輸出至 ONS；以等電壓分佈電容模型估算兩端電流與沿線損失，取較大端電流比較裝置載流量。未含補償、串聯電抗及電壓分佈，需完整潮流與熱模型驗證。",
+        "revision": "DEMO-R2",
+        "asset": "EXC-A",
+        "path": [
+          "WTG-A1-1",
+          "WTG-A1-2",
+          "WTG-A1-3",
+          "WTG-A1-4",
+          "WTG-A1-5",
+          "IAC-A1",
+          "OSS-A",
+          "MTR-A",
+          "EXC-A",
+          "R-EXC",
+          "DOC-EXC"
+        ]
+      },
+      {
+        "id": "R-LF",
+        "title": "潮流與無功補償研究",
+        "body": "設計變更觸發潮流及補償研究重審；關係追蹤不取代電力系統模擬。",
+        "missing": "網路阻抗、變壓器阻抗、電壓控制及補償設定",
+        "doc": "DOC-LF",
+        "excerpt": "設計變更觸發潮流及補償研究重審；關係追蹤不取代電力系統模擬。",
+        "revision": "DEMO-R0",
+        "asset": "ONS",
+        "path": [
+          "WTG-A1-1",
+          "WTG-A1-2",
+          "WTG-A1-3",
+          "WTG-A1-4",
+          "WTG-A1-5",
+          "IAC-A1",
+          "OSS-A",
+          "MTR-A",
+          "EXC-A",
+          "ONS",
+          "R-LF",
+          "DOC-LF"
+        ]
+      },
+      {
+        "id": "R-GCP",
+        "title": "併網容量與輸出限制",
+        "body": "580 MW 為示範併網有功上限。裝置容量超過上限不等於實際違規；需驗證限發控制、損失及併網點實際輸出。",
+        "missing": "併網協議、限發邏輯、併網點潮流",
+        "doc": "DOC-GCP",
+        "excerpt": "580 MW 為示範併網有功上限。裝置容量超過上限不等於實際違規；需驗證限發控制、損失及併網點實際輸出。",
+        "revision": "DEMO-R0",
+        "asset": "GCP",
+        "path": [
+          "WTG-A1-1",
+          "WTG-A1-2",
+          "WTG-A1-3",
+          "WTG-A1-4",
+          "WTG-A1-5",
+          "IAC-A1",
+          "OSS-A",
+          "MTR-A",
+          "EXC-A",
+          "ONS",
+          "GCP",
+          "R-GCP",
+          "DOC-GCP"
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-A1-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 3.2675
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-A2-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 0.9391
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-A3-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 0.8785000000000001
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-A4-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 0.8901
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-B1-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 1.3121
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-B2-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 0.9623999999999999
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-B3-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 0.736
+      },
+      {
+        "statement": "MATCH p = (a:Asset {id:$source})-[:FEEDS*0..14]->(b:Asset) RETURN p, b.id AS target",
+        "params": {
+          "source": "WTG-B4-1"
+        },
+        "rows": 11,
+        "elapsed_ms": 0.7963
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "IAC-A1",
+          "review": "R-IAC"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "MTR-A",
+          "review": "R-MTR"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "EXC-A",
+          "review": "R-EXC"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "ONS",
+          "review": "R-LF"
+        },
+        "rows": 1
+      },
+      {
+        "statement": "MATCH (a:Asset {id:$asset})-[:REQUIRES_REVIEW]->(r:Review {id:$review})-[:SUPPORTED_BY]->(d:Document) RETURN r.id AS id, r.title AS title, r.body AS body, r.missing AS missing, d.id AS doc, d.excerpt AS excerpt, d.revision AS revision",
+        "params": {
+          "asset": "GCP",
+          "review": "R-GCP"
+        },
+        "rows": 1
+      }
+    ],
+    "voltageChanged": false,
+    "baseline": "BASE-R0",
+    "engine": "Relate 1.4.0",
+    "summaryMode": "Deterministic rules; no LLM",
+    "calculationVersion": "EXC-CHARGING-1",
+    "assumptions": [
+      "40 turbines; 20 turbines connected to each transformer",
+      "2 equal export circuits",
+      "pf = 0.95",
+      "60 Hz",
+      "No losses deducted at GCP",
+      "Independent proposal against BASE-R0",
+      "IAC installed ampacity is user supplied; 700 A demo default",
+      "Only the five-turbine collection-end segment is compared",
+      "EXC baseline: 220 kV, 800 A fictional installed ampacity",
+      "EXC includes distributed charging at uniform voltage: Q(x)=Qoss+x*Qc; OSS terminal PF=0.95 with positive reactive export toward ONS; no shunt compensation. Compare maximum terminal current and integrate I(x)^2 for conductor losses. Series reactance, voltage variation and loss feedback excluded; full load flow and thermal verification required",
+      "R = 0.03 ohm/km/phase and C = 0.18 microfarad/km/phase are fixed demo assumptions; verify for the selected cable voltage",
+      "Changing EXC voltage requires transformer, switchgear, termination, insulation and ONS interface review; equipment is not automatically upgraded"
+    ],
+    "id": "5be97cc5-528c-43ca-883b-6cbd57203e45",
+    "time": "2026-11-29T08:57:53.679Z"
+  }
+]
